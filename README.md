@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Siddhi Darwatkar</h1>
 <h3 align="center">🎓 MCA Student | Python Developer | Web & ML Enthusiast</h3>
 
-- 🔭 I’m currently working on **Full-stack web applications using Django| Machine Learning projects with Python | Improving backend & database skills**
+- 🔭 I’m currently working on **Full-stack web applications using Django | Machine Learning projects with Python | Improving backend & database skills**
 
 - 🌱 I’m currently learning **Advanced Python Machine Learning algorithms ReactJS ServiceNow Data Visualization**
 
